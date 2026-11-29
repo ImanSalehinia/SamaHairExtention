@@ -63,9 +63,17 @@ export default function Locations() {
         />
         <link rel="canonical" href="https://samahair.co.uk/hair-extensions-london" />
         <meta property="og:url" content="https://samahair.co.uk/hair-extensions-london" />
+        <meta property="og:type" content="website" />
         <meta property="og:title" content="Hair Extensions in West London | Sama Hair Extensions" />
         <meta
           property="og:description"
+          content="Brentford-based hair extension specialist serving Chiswick, Ealing, Isleworth, Kew, Richmond, Hounslow, Osterley, Syon and Hammersmith."
+        />
+        <meta property="og:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta name="twitter:title" content="Hair Extensions in West London | Sama Hair Extensions" />
+        <meta name="twitter:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta
+          name="twitter:description"
           content="Brentford-based hair extension specialist serving Chiswick, Ealing, Isleworth, Kew, Richmond, Hounslow, Osterley, Syon and Hammersmith."
         />
         <script type="application/ld+json">

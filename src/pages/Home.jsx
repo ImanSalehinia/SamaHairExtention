@@ -97,7 +97,15 @@ export default function Home() {
         <title>Sama Hair Extensions | Premium Hair Specialist UK</title>
         <meta name="description" content="Transform your look with Sama, a premium hair extension specialist in the UK with 3+ years of experience. Keratin bond, tape-in, micro ring and more." />
         <link rel="canonical" href="https://samahair.co.uk/" />
+        <link rel="preload" as="image" href={homeContent.heroImage} />
         <meta property="og:url" content="https://samahair.co.uk/" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Sama Hair Extensions | Premium Hair Specialist UK" />
+        <meta property="og:description" content="Transform your look with Sama, a premium hair extension specialist in the UK with 3+ years of experience. Keratin bond, tape-in, micro ring and more." />
+        <meta property="og:image" content={`https://samahair.co.uk${homeContent.heroImage}`} />
+        <meta name="twitter:title" content="Sama Hair Extensions | Premium Hair Specialist UK" />
+        <meta name="twitter:description" content="Transform your look with Sama, a premium hair extension specialist in the UK with 3+ years of experience. Keratin bond, tape-in, micro ring and more." />
+        <meta name="twitter:image" content={`https://samahair.co.uk${homeContent.heroImage}`} />
         <script type="application/ld+json">
           {JSON.stringify({
             '@context': 'https://schema.org',

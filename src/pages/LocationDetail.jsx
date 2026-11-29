@@ -23,6 +23,13 @@ export default function LocationDetail() {
         <meta name="description" content={area.cardText} />
         <link rel="canonical" href={`https://samahair.co.uk/hair-extensions-london/${area.slug}`} />
         <meta property="og:url" content={`https://samahair.co.uk/hair-extensions-london/${area.slug}`} />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={`Hair Extensions in ${area.name} | Sama Hair Extensions`} />
+        <meta property="og:description" content={area.cardText} />
+        <meta property="og:image" content={area.img ? `https://samahair.co.uk${area.img}` : 'https://samahair.co.uk/og-image.jpg'} />
+        <meta name="twitter:title" content={`Hair Extensions in ${area.name} | Sama Hair Extensions`} />
+        <meta name="twitter:description" content={area.cardText} />
+        <meta name="twitter:image" content={area.img ? `https://samahair.co.uk${area.img}` : 'https://samahair.co.uk/og-image.jpg'} />
         <script type="application/ld+json">
           {JSON.stringify({
             '@context': 'https://schema.org',
@@ -43,6 +50,17 @@ export default function LocationDetail() {
                 addressCountry: settings.addressCountry,
               },
             },
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://samahair.co.uk/' },
+              { '@type': 'ListItem', position: 2, name: 'Areas We Cover', item: 'https://samahair.co.uk/hair-extensions-london' },
+              { '@type': 'ListItem', position: 3, name: area.name, item: `https://samahair.co.uk/hair-extensions-london/${area.slug}` },
+            ],
           })}
         </script>
       </Helmet>

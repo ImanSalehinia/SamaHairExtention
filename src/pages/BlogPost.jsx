@@ -24,6 +24,14 @@ export default function BlogPost() {
         <meta name="description" content={post.excerpt} />
         <link rel="canonical" href={`https://samahair.co.uk/blog/${post.slug}`} />
         <meta property="og:url" content={`https://samahair.co.uk/blog/${post.slug}`} />
+        <meta property="og:type" content="article" />
+        <meta property="og:title" content={post.title} />
+        <meta property="og:description" content={post.excerpt} />
+        <meta property="og:image" content={`https://samahair.co.uk${post.img}`} />
+        <meta property="article:published_time" content={post.date} />
+        <meta name="twitter:title" content={post.title} />
+        <meta name="twitter:description" content={post.excerpt} />
+        <meta name="twitter:image" content={`https://samahair.co.uk${post.img}`} />
         <script type="application/ld+json">
           {JSON.stringify({
             '@context': 'https://schema.org',
@@ -44,6 +52,17 @@ export default function BlogPost() {
               '@type': 'WebPage',
               '@id': `https://samahair.co.uk/blog/${post.slug}`,
             },
+          })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify({
+            '@context': 'https://schema.org',
+            '@type': 'BreadcrumbList',
+            itemListElement: [
+              { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://samahair.co.uk/' },
+              { '@type': 'ListItem', position: 2, name: 'Blog', item: 'https://samahair.co.uk/blog' },
+              { '@type': 'ListItem', position: 3, name: post.title, item: `https://samahair.co.uk/blog/${post.slug}` },
+            ],
           })}
         </script>
       </Helmet>

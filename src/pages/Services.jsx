@@ -6,6 +6,36 @@ import { services } from '../data/services';
 import { servicesFaq } from '../data/servicesFaq';
 import './Services.css';
 
+function faqAnswerToHtml(md) {
+  return md.split(/\n\n+/).map(block => {
+    const lines = block.split('\n');
+    let i = 0;
+    const introLines = [];
+    while (i < lines.length && !lines[i].trim().startsWith('- ')) {
+      introLines.push(lines[i]);
+      i++;
+    }
+    const bulletLines = lines.slice(i);
+    let html = '';
+    if (introLines.length) html += `<p>${introLines.join(' ').trim()}</p>`;
+    if (bulletLines.length) html += `<ul>${bulletLines.map(l => `<li>${l.trim().replace(/^- /, '')}</li>`).join('')}</ul>`;
+    return html;
+  }).join('');
+}
+
+const faqJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: servicesFaq.categories.flatMap(cat => cat.items.map(item => ({
+    '@type': 'Question',
+    name: item.q,
+    acceptedAnswer: {
+      '@type': 'Answer',
+      text: faqAnswerToHtml(item.a),
+    },
+  }))),
+};
+
 export default function Services() {
   return (
     <>
@@ -14,6 +44,14 @@ export default function Services() {
         <meta name="description" content="Keratin bond, tape-in, micro ring, nano ring and clip-in hair extensions. Transparent pricing and full details from Sama Hair Extensions UK." />
         <link rel="canonical" href="https://samahair.co.uk/services" />
         <meta property="og:url" content="https://samahair.co.uk/services" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Services & Pricing | Sama Hair Extensions UK" />
+        <meta property="og:description" content="Keratin bond, tape-in, micro ring, nano ring and clip-in hair extensions. Transparent pricing and full details from Sama Hair Extensions UK." />
+        <meta property="og:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta name="twitter:title" content="Services & Pricing | Sama Hair Extensions UK" />
+        <meta name="twitter:description" content="Keratin bond, tape-in, micro ring, nano ring and clip-in hair extensions. Transparent pricing and full details from Sama Hair Extensions UK." />
+        <meta name="twitter:image" content="https://samahair.co.uk/og-image.jpg" />
+        <script type="application/ld+json">{JSON.stringify(faqJsonLd)}</script>
       </Helmet>
 
       {/* PAGE HEADER */}

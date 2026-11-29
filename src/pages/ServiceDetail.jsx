@@ -18,6 +18,18 @@ export default function ServiceDetail() {
     return <Navigate to="/services" replace />;
   }
 
+  const ogImage = service.sections.find(s => s.img)?.img || placeholderImages[0].img;
+
+  const breadcrumbJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://samahair.co.uk/' },
+      { '@type': 'ListItem', position: 2, name: 'Services', item: 'https://samahair.co.uk/services' },
+      { '@type': 'ListItem', position: 3, name: service.name, item: `https://samahair.co.uk/services/${service.slug}` },
+    ],
+  };
+
   return (
     <>
       <Helmet>
@@ -25,6 +37,14 @@ export default function ServiceDetail() {
         <meta name="description" content={service.desc} />
         <link rel="canonical" href={`https://samahair.co.uk/services/${service.slug}`} />
         <meta property="og:url" content={`https://samahair.co.uk/services/${service.slug}`} />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={`${service.name} | Sama Hair Extensions UK`} />
+        <meta property="og:description" content={service.desc} />
+        <meta property="og:image" content={`https://samahair.co.uk${ogImage}`} />
+        <meta name="twitter:title" content={`${service.name} | Sama Hair Extensions UK`} />
+        <meta name="twitter:description" content={service.desc} />
+        <meta name="twitter:image" content={`https://samahair.co.uk${ogImage}`} />
+        <script type="application/ld+json">{JSON.stringify(breadcrumbJsonLd)}</script>
       </Helmet>
 
       {/* PAGE HEADER */}

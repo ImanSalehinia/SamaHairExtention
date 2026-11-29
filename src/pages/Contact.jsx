@@ -81,6 +81,13 @@ export default function Contact() {
         <meta name="description" content="Book your hair extension appointment with Sama. Get in touch for a free consultation or to reserve your slot." />
         <link rel="canonical" href="https://samahair.co.uk/contact" />
         <meta property="og:url" content="https://samahair.co.uk/contact" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Book Appointment | Sama Hair Extensions UK" />
+        <meta property="og:description" content="Book your hair extension appointment with Sama. Get in touch for a free consultation or to reserve your slot." />
+        <meta property="og:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta name="twitter:title" content="Book Appointment | Sama Hair Extensions UK" />
+        <meta name="twitter:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta name="twitter:description" content="Book your hair extension appointment with Sama. Get in touch for a free consultation or to reserve your slot." />
       </Helmet>
 
       {/* PAGE HEADER */}

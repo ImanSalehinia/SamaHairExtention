@@ -18,6 +18,13 @@ export default function About() {
         />
         <link rel="canonical" href="https://samahair.co.uk/about" />
         <meta property="og:url" content="https://samahair.co.uk/about" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="About Sama Hair Extensions | Luxury Hair Extensions in London" />
+        <meta property="og:description" content="Learn about Sama Hair Extensions — luxury hair extensions in London. Explore keratin bond, nano ring, micro ring, tape-in, clip-in, halo and more." />
+        <meta property="og:image" content={`https://samahair.co.uk${aboutContent.heroImage}`} />
+        <meta name="twitter:title" content="About Sama Hair Extensions | Luxury Hair Extensions in London" />
+        <meta name="twitter:description" content="Learn about Sama Hair Extensions — luxury hair extensions in London. Explore keratin bond, nano ring, micro ring, tape-in, clip-in, halo and more." />
+        <meta name="twitter:image" content={`https://samahair.co.uk${aboutContent.heroImage}`} />
       </Helmet>
 
       {/* HERO */}

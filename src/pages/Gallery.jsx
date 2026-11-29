@@ -20,6 +20,13 @@ export default function Gallery() {
         <meta name="description" content="Browse Sama's portfolio of hair extension transformations — keratin bond, tape-in, nano &amp; micro ring and before &amp; after results." />
         <link rel="canonical" href="https://samahair.co.uk/gallery" />
         <meta property="og:url" content="https://samahair.co.uk/gallery" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Gallery | Sama Hair Extensions UK" />
+        <meta property="og:description" content="Browse Sama's portfolio of hair extension transformations — keratin bond, tape-in, nano & micro ring and before & after results." />
+        <meta property="og:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta name="twitter:title" content="Gallery | Sama Hair Extensions UK" />
+        <meta name="twitter:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta name="twitter:description" content="Browse Sama's portfolio of hair extension transformations — keratin bond, tape-in, nano & micro ring and before & after results." />
       </Helmet>
 
       {/* PAGE HEADER */}

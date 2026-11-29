@@ -17,6 +17,19 @@ export default function Blog() {
         />
         <link rel="canonical" href="https://samahair.co.uk/blog" />
         <meta property="og:url" content="https://samahair.co.uk/blog" />
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content="Hair Extension Tips & Guides | Sama Hair Extensions Blog" />
+        <meta
+          property="og:description"
+          content="Advice on choosing, styling and caring for your hair extensions, from the Sama Hair Extensions studio in Brentford."
+        />
+        <meta property="og:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta name="twitter:title" content="Hair Extension Tips & Guides | Sama Hair Extensions Blog" />
+        <meta name="twitter:image" content="https://samahair.co.uk/og-image.jpg" />
+        <meta
+          name="twitter:description"
+          content="Advice on choosing, styling and caring for your hair extensions, from the Sama Hair Extensions studio in Brentford."
+        />
       </Helmet>
 
       {/* PAGE HEADER */}
