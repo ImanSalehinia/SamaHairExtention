@@ -28,7 +28,7 @@ export default function BlogPost() {
         <meta property="og:title" content={post.title} />
         <meta property="og:description" content={post.excerpt} />
         <meta property="og:image" content={`https://samahair.co.uk${post.img}`} />
-        <meta property="article:published_time" content={post.date} />
+        <meta property="article:published_time" content={new Date(post.date).toISOString()} />
         <meta name="twitter:title" content={post.title} />
         <meta name="twitter:description" content={post.excerpt} />
         <meta name="twitter:image" content={`https://samahair.co.uk${post.img}`} />
